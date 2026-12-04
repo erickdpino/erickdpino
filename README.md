@@ -9,4 +9,4 @@ Estudio Análisis y Desarrollo de Sistemas en IFSul y UTEC, en Rivera, Uruguay. 
 
 ## Contacto
 
-[LinkedIn](https://www.linkedin.com/in/erick-del-pino-pintos)
+[LinkedIn](https://www.linkedin.com/in/erick-del-pino-pintos-083331311)
